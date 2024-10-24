@@ -1,0 +1,32 @@
+
+TEAM5 | Functions from User Perspective | Functions from Designer perspective
+-- | -- | --
+1 | SEALING PAPERS | STORE THE PAPERS
+2 |   | BRING THE PAPERS
+3 |   | HOLD THE PAPERS
+4 |   | DIPPING THE BRUSH IN GLUE
+5 |   | APPLY THE GLUE
+6 |   | APPLY THE PRESSURE
+7 |   | BLOW AIR
+8 |   | STACK
+9 |   | NOTIFY
+
+
+  |   | CONCEPT DESIGN
+-- | -- | --
+Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5
+1 | STORE THE PAPERS | Box | Hard sheet | Box | Hard sheet | Box
+2 | BRING THE PAPERS | Roller gears | Conveyer belt | Conveyer belt | Conveyer belt | Slider
+3 | HOLD THE PAPERS | Clips | Stopper | Clips | clips | Clips
+4 | DISPENCING GLUE | Mechanical hand | Squeezer | Mechanical hand | Mechanical hand | Mechanical hand
+5 | APPLY THE GLUE | Glue stick | Brushes | Brush | brush | soponge
+6 | APPLY THE PRESSURE | Block | Roller | Slider | Roller | slider
+7 | BLOW AIR | Fan | Heater | Heater | Fan | Fan
+8 | STACK | Roller gears | Conveyer belt | Roller gears | Conveyer  belt | Roller gears
+9 | NOTIFY | IR sensor | Ultrasonic sensor | IR sensor | IR sensor | Ultrasonic sensor
+
+<!--EndFragment-->
+</body>
+</html>
+
+
