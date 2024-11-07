@@ -2,7 +2,14 @@
 TEAM5 | Functions from User Perspective | Functions from Designer perspective
 -- | -- | --
 1 | SEALING PAPERS | STORE THE PAPERS
-2 |   | BRING THE PAPERS
+2 |   | STORAGE
+3 |   | DISPENSING PAPER
+4 |   | GLUING AND PRESSING
+5 |   | INDICATION
+
+<!--EndFragment-->
+</body>
+</html>
 3 |   | HOLD THE PAPERS
 4 |   | DIPPING THE BRUSH IN GLUE
 5 |   | APPLY THE GLUE
