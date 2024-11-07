@@ -7,17 +7,6 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 4 |   | GLUING AND PRESSING
 5 |   | INDICATION
 
-<!--EndFragment-->
-</body>
-</html>
-3 |   | HOLD THE PAPERS
-4 |   | DIPPING THE BRUSH IN GLUE
-5 |   | APPLY THE GLUE
-6 |   | APPLY THE PRESSURE
-7 |   | BLOW AIR
-8 |   | STACK
-9 |   | NOTIFY
-
 ![Screenshot 2024-11-07 083711](https://github.com/user-attachments/assets/aeea50f4-4259-426f-9f92-8b157c5bc190)
 
  
