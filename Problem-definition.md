@@ -26,9 +26,6 @@
 23 | Should the machine be safe for amatures? | yes | yes |   |  
 24 | Should the machine have auto cleaning facility? | manually maintained. | yes |   |  
 
-<!--EndFragment-->
-</body>
-</html>
 
 
   | PROBLEM DEFINITION
@@ -44,18 +41,3 @@ VERSION 1.3 | Design a budget friendly ,semi-automatic office assistant bot, whi
 </body>
 </html>
 
-<!--EndFragment-->
-</body>
-</html>
-
-16 | how much space should the bot consume? | 2 sq ft area |   |   | yes
-17 | what kind of papers should it seal? | all kinds | yes |   |  
-18 | what size of papers should it seal? | all sizes | yes |   |  
-19 | Do you want any alerting system ? | yes |   | yes |  
-20 | what kind of alerting system do you prefer? | a notification to my phone and some kind of sound by the machine |   | yes |  
-21 | what colour do you prefer? | black |   |   | yes
-22 | matte or glossy? | matte |   |   | yes
-
-<!--EndFragment-->
-</body>
-</html>
