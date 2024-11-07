@@ -29,3 +29,9 @@
 | **Score (+)**     |         | 30       | 37       | 0        | 29       | 31       |
 | **Score (-)**     |         | 25       | 19       | 0        | 24       | 28       |
 | **Total**         |         | 5        | 24       | 0        | 5        | 3        |
+
+![dee1](https://github.com/user-attachments/assets/693c868a-8c33-4c7c-b1fb-02fa3499bfb3)
+![dee2](https://github.com/user-attachments/assets/8625400e-16c6-4e00-bec3-27a779d8027d)
+![dee3](https://github.com/user-attachments/assets/77649b3b-1f03-439f-9e53-f884dbb1ef13)
+![Screenshot 2024-11-07 081041](https://github.com/user-attachments/assets/ab370f11-1881-41fb-be00-2e485e1c6c5d)
+
