@@ -18,14 +18,6 @@
 15 | what should be maximum budget? | 5000rs |   |   | yes
 
 
-**Problem definition:**
-
-VERSION 1.1 | A bot used in offices to seal all kinds and all sizes of paper with glue. It should be wireless, portable and waterproof.
--- | --
-  |   |   |   |   |  
-VERSION 1.2 | The design of the bot should be such that it can be used in offices to seal all sizes and kinds of paper with glue.The machine should be both wireless and portable and also waterproof.The machine should perform the function of sealing papers, it should be automatic. It should have an alerting mechanism which can send notification to the phone and also make some kind of sound after the work is done.
-  |   |   |   |   |  
-VERSION 1.3 | Design an office assistant bot, which can seal papers of all kinds and sizes. The machine should be easily portable and wireless. It should be waterproof too. The machine should be semi-automatic and have an alerting system which can notify the user by sending a message to their mobile and also make some kind of sound after the work is done. The bot should weigh 3kgs or less, consume 2 sqft of area and it should run 8 hours a day and seal 60 papers per minute. the bot should be matte black in colour and should be ready in 3 months. The budget for making the bot is Rs5000.
 
 <!--EndFragment-->
 </body>
