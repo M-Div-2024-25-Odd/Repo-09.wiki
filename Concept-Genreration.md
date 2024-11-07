@@ -11,6 +11,7 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 8 |   | STACK
 9 |   | NOTIFY
 
+![Screenshot 2024-11-07 083711](https://github.com/user-attachments/assets/aeea50f4-4259-426f-9f92-8b157c5bc190)
 
  
 ## Concept Design Table
