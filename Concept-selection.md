@@ -18,17 +18,20 @@
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
 |-------------------|---------|----------|----------|----------|----------|----------|
-| Safety            | 7       | +        | ++       | DATUM    | +        | -        |
-| Ease of use       | 9       | -        | +        | DATUM    | --       | -        |
-| Portability       | 6       | 0        | -        | DATUM    | +        | --       |
-| Maintenance       | 8       | -        | 0        | DATUM    | +        | +        |
-| Aesthetics        | 5       | ++       | ++       | DATUM    | 0        | +        |
-| Manpower          | 4       | --       | +        | DATUM    | ++       | +        |
-| Weight            | 6       | +        | -        | DATUM    | -        | 0        |
-| Cost              | 7       | +        | -        | DATUM    | 0        | ++       |
-| **Score (+)**     |         | 30       | 37       | 0        | 29       | 31       |
-| **Score (-)**     |         | 25       | 19       | 0        | 24       | 28       |
-| **Total**         |         | 5        | 24       | 0        | 5        | 3        |
+Safety              |        7|        + |       ++ |    DATUM | +
+Ese of use          |        9|        - |       +  |    DATUM | --
+Portability         |       6 |        0 |        - |    DATUM | +
+Maintainance        |        8|        - |        0 |    DATUM | +
+Aesthetic           |       5 |       ++ |       ++ |    DATUM | 0
+Manpower            |       4 |       -- |        + |    DATUM | ++
+Cost                |       7 |        + |        - |    DATUM | 0
+Score(+)            |         |       30 |       37 |        0 | 29
+Score (-)           |         |       25 |       19 |        0 | 24
+Total               |         |        5 |       24 |        0 | 5
+
+<!--EndFragment-->
+</body>
+</html>
 
 ![dee1](https://github.com/user-attachments/assets/693c868a-8c33-4c7c-b1fb-02fa3499bfb3)
 ![dee2](https://github.com/user-attachments/assets/8625400e-16c6-4e00-bec3-27a779d8027d)
