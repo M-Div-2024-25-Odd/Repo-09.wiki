@@ -23,6 +23,17 @@
 ## 6.4 BILLS OF MATERIALS(BOM)
 
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
-# 1.Conveyer belt Mechanism
+**Conveyer belt Mechanism**
+
+https://youtu.be/1mqPsi3MZdk?si=dd_1mZimZDPWJjhP
+
+**Rack and pinion Mechanism** 
+
+https://youtu.be/uKnzbS89UpA?si=dypqpfdUDsjnTLnZ
+
+**Hinge Mechanism**
+
+https://youtu.be/GTzosiCucAw?si=hVjZn118Ly9gsZ4s
+
 
 
