@@ -106,7 +106,7 @@ Torque = Force x r x FoS                                ( r = radial distance fr
 Conclusion : From the resulting Torque , a Servo motor of 60 rpm is suitable for servo.
 
 
-## BATTERY SELECTION
+## ADAPTER SELECTION
 
 Requirement : 2 DC Motor and 1 Servo Motor
 
